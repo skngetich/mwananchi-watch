@@ -1,0 +1,47 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.19.11"
+  },
+  "cells": [
+    {
+      "id": "yIBJ",
+      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "mZhX",
+      "code_hash": "134f0ce910e8b557aa5f241f8fbbe50f",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><h1 id=\"enhancing-civic-engagement-and-accountability-of-kenyan-parliament-using-topic-modeling-using-llm\">Enhancing Civic Engagement and Accountability of Kenyan Parliament Using Topic Modeling using LLM</h1></span>"
+          }
+        }
+      ],
+      "console": []
+    },
+    {
+      "id": "lWvG",
+      "code_hash": "510f8cc17a1f36450dc59cbb58d6dd48",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/plain": ""
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
